@@ -12,6 +12,16 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    icon: 'fas fa-calendar-check',
+    iconColor: '#F9C935',
+    badge: 'Product',
+    badgeColor: '#c9a96e',
+    title: 'YOYU',
+    description: 'Social plan-sharing app — dining, rides, movies, events, and outings with real, verified people nearby. Host approvals, mutual post-plan ratings, live MapLibre radius discovery, and realtime chat. React Native + Supabase (Postgres, Auth, Realtime, RLS) backend. In active development, coming soon to Android & iOS.',
+    stack: ['React Native', 'Supabase', 'PostgreSQL', 'MapLibre', 'Firebase FCM', 'Next.js'],
+    live: 'https://yoyu.vercel.app',
+  },
+  {
     icon: 'fas fa-users',
     iconColor: '#ec4899',
     badge: 'Product',
