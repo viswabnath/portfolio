@@ -50,7 +50,7 @@ export const projects: Project[] = [
     title: 'OneMark Internal Portal',
     description: 'Full-featured HR & finance portal for an agency — payslip/invoice/quotation PDF generation, 3-role RBAC (admin / HR / employee), real-time Firestore listeners, audit log, timesheet approval, and automated birthday/anniversary alerts via Firebase Cloud Functions.',
     stack: ['React 18', 'Vite', 'Firebase', 'Firestore', 'html2pdf.js', 'Vercel'],
-    live: 'https://lekka-sass.vercel.app',
+    live: 'https://lekka.onemark.digital',
   },
   {
     icon: 'fas fa-cube',
