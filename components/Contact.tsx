@@ -28,7 +28,7 @@ export default function Contact() {
     <section className="section contact-section" id="contact">
       <div className="container">
         <div className="sec-label">Let&apos;s connect</div>
-        <h2 className="sec-h2 reveal-h">Ready to build<br /><em>something great?</em></h2>
+        <h2 className="sec-h2 reveal-h">Have a role<br /><em>or a project?</em></h2>
         <div className="contact-grid">
           <div className="contact-info">
             <div className="ci-item">
@@ -48,8 +48,15 @@ export default function Contact() {
             <div className="ci-item">
               <div className="ci-icon"><i className="fas fa-clock"></i></div>
               <div>
-                <h4>System Status</h4>
-                <span>Accepting high-impact engineering roles</span>
+                <h4>Availability</h4>
+                <span>Open to senior engineering roles — hybrid or remote</span>
+              </div>
+            </div>
+            <div className="ci-item">
+              <div className="ci-icon"><i className="fas fa-language"></i></div>
+              <div>
+                <h4>Languages</h4>
+                <span>English · Telugu · Hindi (basic)</span>
               </div>
             </div>
             <div className="ci-item">
@@ -70,12 +77,6 @@ export default function Contact() {
             </a>
             <a href="https://twitter.com/viswabnath" target="_blank" rel="noopener noreferrer" className="soc-card twitter">
               <i className="fab fa-twitter"></i><span>Twitter</span>
-            </a>
-            <a href="https://codepen.io/viswabnath" target="_blank" rel="noopener noreferrer" className="soc-card codepen">
-              <i className="fab fa-codepen"></i><span>CodePen</span>
-            </a>
-            <a href="https://www.instagram.com/viswabnath/" target="_blank" rel="noopener noreferrer" className="soc-card instagram">
-              <i className="fab fa-instagram"></i><span>Instagram</span>
             </a>
             <a href="https://medium.com/@viswabnath" target="_blank" rel="noopener noreferrer" className="soc-card onemark">
               <i className="fab fa-medium"></i><span>Medium</span>

@@ -1,3 +1,4 @@
+import { calcExpYears } from '@/lib/expYears'
 const FALLBACK_BIO = 'Senior engineer who turns AI tools into production systems — shipping things that cannot fail.'
 
 async function fetchBio(): Promise<string> {
@@ -17,7 +18,7 @@ async function fetchBio(): Promise<string> {
         max_tokens: 60,
         messages: [{
           role: 'user',
-          content: 'Write one punchy sentence (max 18 words, no quotes) for a portfolio hero card describing: Senior engineer, 8+ yrs, Angular/React/AI, built clinical platform 50 countries, co-founded agency, shipped 3D app with zero prior 3D experience, AI-native workflow with Claude Code.',
+          content: `Write one punchy sentence (max 18 words, no quotes) for a portfolio hero card describing: Senior engineer, ${calcExpYears()}+ yrs, Angular/React/AI, built clinical platform 50 countries, co-founded agency, shipped 3D app with zero prior 3D experience, AI-native workflow with Claude Code.`,
         }],
       }),
       next: { revalidate: 86400 },
@@ -98,7 +99,7 @@ export default async function ClaudeStats() {
       </ul>
 
       <div className="claude-footer-note">
-        Certified Anthropic practitioner · AI-native workflow since 2024
+        Anthropic Claude Code courses · AI-assisted workflow since 2024
       </div>
     </div>
   )

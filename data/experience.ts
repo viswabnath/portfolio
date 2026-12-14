@@ -12,10 +12,10 @@ export interface ExperienceItem {
 export const experience: ExperienceItem[] = [
   {
     number: '01',
-    title: 'Senior Software Engineer',
-    company: 'CLARIO — Channelsoft',
+    title: 'Senior Software Engineer (Contract)',
+    company: 'CLARIO (Thermo Fisher Scientific) — via Channelsoft',
     period: 'Jan 2024 – Present',
-    summary: 'Leading development of clinical research applications for global healthcare technology solutions.',
+    summary: 'Contracting through Channelsoft on clinical research applications for CLARIO, now part of Thermo Fisher Scientific. Hybrid — Vijayawada office on a periodic basis, otherwise remote from Kakinada.',
     achievements: [
       'Architected multi-language clinical research platform supporting 15+ languages across 50 countries',
       'Built automated CLI tools reducing deployment time by 75% (4 hours → 15 minutes)',
@@ -27,6 +27,21 @@ export const experience: ExperienceItem[] = [
   },
   {
     number: '02',
+    title: 'Co-Founder · Application Development Lead',
+    company: 'OneMark Digital',
+    period: '2020 – Present · Part-time',
+    summary: 'Digital marketing agency spanning design, video production and application development. I own application development, building alongside my full-time role during evenings and weekends.',
+    achievements: [
+      'Delivered 50+ client projects — event microsites, enterprise portals, SaaS products and AI-powered tools',
+      'Built the OneMark Internal Portal: payslips, invoices, timesheets, 3-role RBAC and audit logs on React + Firebase',
+      'Shipped in-house tools adopted by the team: Compreso (image compression), CompresoClean (macOS cleaner), GhostGrab (video metadata stripping)',
+      'Built the AI-assisted 3D walkthrough offering for real estate clients using Claude Code + Blender MCP',
+    ],
+    stack: ['Next.js', 'React', 'Firebase', 'Supabase', 'GSAP', 'Three.js', 'Claude Code', 'Vercel'],
+    color: '#f472b6',
+  },
+  {
+    number: '03',
     title: 'Lead Frontend Developer',
     company: 'Purple Drive Technologies (TCS Contract)',
     period: 'Oct 2022 – Jan 2024',
@@ -41,7 +56,7 @@ export const experience: ExperienceItem[] = [
     color: '#c084fc',
   },
   {
-    number: '03',
+    number: '04',
     title: 'Software Developer',
     company: 'Gariyasi Systems Pvt Ltd',
     period: 'Apr 2021 – Sep 2022',
@@ -56,7 +71,7 @@ export const experience: ExperienceItem[] = [
     color: '#4ade80',
   },
   {
-    number: '04',
+    number: '05',
     title: 'Software Developer',
     company: 'Sellcraft Global Solutions',
     period: '2017 – 2021',

@@ -1,4 +1,5 @@
 import { NextResponse } from 'next/server'
+import { calcExpYears } from '@/lib/expYears'
 
 export const runtime = 'nodejs'
 // Revalidate once per day — bio doesn't need to change frequently
@@ -28,7 +29,7 @@ export async function GET() {
           content: `Write exactly one sentence (max 20 words) describing this engineer for a portfolio hero card. Be specific, punchy, and impressive. No quotes.
 
 Facts:
-- Senior Software Engineer, 8+ years
+- Senior Software Engineer, ${calcExpYears()}+ years
 - Angular expert, React, Next.js
 - Built clinical platform used in 50 countries
 - Co-founded Onemark Digital (agency)

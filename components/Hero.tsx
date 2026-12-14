@@ -181,14 +181,14 @@ export default function Hero() {
       { text: '', color: '', delay: 200 },
       { text: '◆  Running: git log --format="%s" -4', color: 'rgba(255,255,255,.4)', delay: 400, tool: true },
       { text: '', color: '', delay: 150 },
-      { text: '  ✓ Shipped FamilyWall AI bot to production', color: '#4ade80', delay: 100 },
+      { text: '  ✓ Shipped Manvi OS WhatsApp AI assistant', color: '#4ade80', delay: 100 },
       { text: '  ✓ 4h deploy → 15min via custom CLI tool', color: '#4ade80', delay: 100 },
       { text: '  ✓ 3D house walkthrough, zero 3D experience', color: '#4ade80', delay: 100 },
       { text: '  ✓ Programmatic video with Remotion + Claude', color: '#4ade80', delay: 100 },
       { text: '', color: '', delay: 300 },
       { text: '> claude "availability?"', color: '#cc785c', delay: 700 },
       { text: '', color: '', delay: 200 },
-      { text: '  Open to senior engineering roles. Let\'s build.', color: '#fbbf24', delay: 400 },
+      { text: '  Open to senior engineering roles. Say hello.', color: '#fbbf24', delay: 400 },
     ]
 
     let lineIdx = 0
@@ -277,7 +277,7 @@ export default function Hero() {
     <section className="hero" id="home">
       <div className="hero-grid">
         <div className="hero-identity">
-          <p className="hero-kicker"><span className="kicker-dot"></span> Systems online. Ready to ship.</p>
+          <p className="hero-kicker"><span className="kicker-dot"></span> Kakinada, India · Open to senior roles</p>
           <h1 className="hero-name">
             <span className="name-row name-row-1">Viswanath</span>
             <span className="name-row name-row-2"><em>Bodasakurthi</em></span>

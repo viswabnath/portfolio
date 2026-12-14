@@ -2,7 +2,7 @@
 
 Personal portfolio of a Senior Software Engineer with 9+ years across clinical tech, banking, blockchain, and AI-powered SaaS. Built with Next.js 15 App Router, Three.js, and GSAP.
 
-**Live:** [viswabnath.github.io/portfolio](https://viswabnath.github.io/portfolio)
+**Live:** [viswabnath.vercel.app](https://viswabnath.vercel.app)
 
 ---
 
@@ -11,7 +11,7 @@ Personal portfolio of a Senior Software Engineer with 9+ years across clinical t
 | Layer | Technology |
 |---|---|
 | Framework | Next.js 15 App Router + TypeScript |
-| 3D / Shader | Three.js r128 — custom GLSL aurora fragment shader |
+| 3D / Shader | Three.js — custom GLSL aurora fragment shader |
 | Animations | GSAP 3.15 + ScrollTrigger |
 | Styling | Global CSS design system (tokens in `:root`) |
 | OG Image | `@vercel/og` — branded 1200×630 card at `/api/og` |

@@ -15,6 +15,8 @@ npm run dev      # → http://localhost:3000 (predev auto-cleans .next)
 npm run build    # production build — must pass with zero errors before committing
 ```
 
+There is no lint or test setup; `npm run build` (includes type-checking) is the only verification step.
+
 ## Architecture
 
 **Next.js 15 App Router + TypeScript.** Single-page portfolio with component-based sections.
@@ -23,6 +25,10 @@ npm run build    # production build — must pass with zero errors before commit
 - `lib/expYears.ts` — single source of truth for experience year calculation. Used by Hero, About, layout.tsx, and og/route.tsx.
 - `data/*.ts` — all site content as typed arrays. Add/edit content here only.
 - `components/` — one file per section. GSAP animations use `gsap.context()` with `ctx.revert()` cleanup.
+- `app/page.tsx` — composes all sections in order; `AuroraCanvas` (Three.js background) and the custom cursor divs (`cur-dot`/`cur-ring`) live here, not in `layout.tsx`.
+- `app/api/claude-bio/route.ts` — Node runtime, revalidates daily; calls the Anthropic API for the hero bio. `components/ClaudeStats.tsx` also calls Anthropic server-side. Both need `ANTHROPIC_API_KEY` (set in Vercel) and fall back to static text when it's missing, so the site works without it locally.
+- `components/GitHubStats.tsx` — fetches the public GitHub API client-side for the `viswabnath` user (no token); `DevPanelAnimator` animates the GitHub/Claude "dev panel" in `page.tsx`.
+- `types/*.d.ts` — ambient declarations (e.g. CSS imports).
 - `app/api/og/route.tsx` — edge runtime OG image. Cannot import from `@/lib` — duplicates `calcExpYears` inline by design.
 
 ## Content Updates
