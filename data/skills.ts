@@ -1,30 +1,35 @@
-export interface SkillBar {
-  name: string
-  percent: number
+export interface SkillGroup {
+  title: string
+  items: string[]
 }
 
-export const skillBars: SkillBar[] = [
-  { name: 'HTML / CSS', percent: 98 },
-  { name: 'Angular', percent: 95 },
-  { name: 'TypeScript / JavaScript', percent: 95 },
-  { name: 'React / Ionic', percent: 88 },
-  { name: 'AI Agents / Claude / MCP', percent: 85 },
-  { name: 'Node.js / Express', percent: 78 },
-  { name: 'Java / Spring Boot', percent: 70 },
-  { name: 'Next.js', percent: 85 },
-  { name: 'PostgreSQL / MongoDB', percent: 80 },
-  { name: 'Redis / RabbitMQ', percent: 72 },
-  { name: 'Docker / Podman / Cloud', percent: 82 },
-  { name: 'Blockchain / Multichain', percent: 85 },
-  { name: 'TDD / Jest / Mocha', percent: 88 },
-  { name: 'Git / CI/CD', percent: 90 },
-]
-
-export const cloudTags: string[] = [
-  'Three.js', 'GSAP', 'Lenis', 'Firebase',
-  'Redis', 'RabbitMQ', 'Java 17', 'Flyway',
-  'Hyperledger', 'Smart Contracts', 'Linux',
-  'Podman', 'GitLab CI', 'Applanga',
-  'HIPAA', 'Claude API', 'Gemini AI', 'LLM Tooling',
-  'MCP', 'Supabase', 'Vercel', 'AWS S3', 'Swift / SwiftUI', 'FastAPI',
+export const skillGroups: SkillGroup[] = [
+  {
+    title: 'Frontend',
+    items: ['Angular', 'React', 'Next.js', 'TypeScript', 'JavaScript', 'Ionic', 'HTML / CSS', 'GSAP', 'Three.js', 'Lenis'],
+  },
+  {
+    title: 'Backend & APIs',
+    items: ['Node.js / Express', 'Java 17 / Spring Boot', 'FastAPI', 'REST APIs'],
+  },
+  {
+    title: 'Data & Messaging',
+    items: ['PostgreSQL', 'MongoDB', 'Redis', 'RabbitMQ', 'Flyway', 'Firebase', 'Supabase'],
+  },
+  {
+    title: 'Cloud & DevOps',
+    items: ['Docker / Podman', 'GitLab CI', 'Git', 'AWS S3', 'Vercel', 'Linux'],
+  },
+  {
+    title: 'Testing',
+    items: ['Jest', 'Mocha / Chai', 'TDD'],
+  },
+  {
+    title: 'AI & Automation',
+    items: ['Claude API', 'Claude Code', 'MCP', 'Gemini AI', 'LLM tooling'],
+  },
+  {
+    title: 'Domain',
+    items: ['Clinical / HIPAA', 'Multichain', 'Hyperledger', 'Smart Contracts', 'Localization (Applanga)', 'Swift / SwiftUI'],
+  },
 ]
