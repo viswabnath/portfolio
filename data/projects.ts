@@ -42,6 +42,17 @@ export const projects: Project[] = [
     live: 'https://findb-app.vercel.app',
   },
   {
+    icon: 'fas fa-map-marked-alt',
+    iconColor: '#ff6a5a',
+    badge: 'Product',
+    badgeColor: '#c9a96e',
+    title: 'My Year on the Map',
+    description: 'Turns a Google Maps Timeline export into a 9:16 travel video, entirely in the browser — the location file never leaves the device. Detects home, trips and road, train or air travel, draws a spinning satellite globe with a km counter, and exports MP4. Free and open source.',
+    stack: ['JavaScript', 'Canvas API', 'WebGL2', 'WebCodecs', 'Vercel'],
+    github: 'https://github.com/viswabnath/my-year-on-the-map',
+    live: 'https://my-year-on-the-map.vercel.app',
+  },
+  {
     icon: 'fas fa-brain',
     iconColor: '#25D366',
     badge: 'Product',
